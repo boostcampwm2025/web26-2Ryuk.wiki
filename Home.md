@@ -1,8 +1,5 @@
 ## 🧑‍🤝‍🧑 팀원 구성
 
-<div align="center">
-   
-| 김윤영 | 윤수연 | 허우솔 | 현승준 |
-| :---: | :---: | :---: | :---: |
-| ![김윤영 프로필](https://github.com/KimYunYeong.png?size=150) | ![윤수연 프로필](https://github.com/seha01130.png?size=150) | ![허우솔 프로필](https://github.com/huh woosol.png?size=150) | ![현승준 프로필](https://github.com/seungjoonH.png?size=150) | 
-| [@KimYunYeong](https://github.com/KimYunYeong) | [@seha01130](https://github.com/seha01130) | [@dnthf652](https://github.com/dnthf652) |  [@seungjoonH](https://github.com/seungjoonH) |
+| <img src="https://avatars.githubusercontent.com/u/61217259?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/102642679?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/50689050?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/50124461?v=4" width="120" style="border-radius: 50%;" /> |
+| :--------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------: |
+| **J060\_김윤영** | **J167\_윤수연** | **J288\_허우솔** | **J289\_현승준** |
