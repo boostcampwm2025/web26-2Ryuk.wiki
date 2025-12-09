@@ -14,7 +14,7 @@
 <img width="624" height="698" alt="image" src="https://github.com/user-attachments/assets/d4369950-bc5a-4cf7-82fd-1239b71bea61" />
 
 
-## 그라운드 룰
+# 그라운드 룰
 
 ## ✅ 적극적인 리액션
 
