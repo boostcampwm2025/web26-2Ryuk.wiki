@@ -1,3 +1,7 @@
+## 팀명
+**2Ryuk**
+운명처럼 모인 4명의 개발자가 **26(이륙)** 이라는 이름 아래, 함께 더 높은 곳으로 비상하겠다는 의미를 담았다.
+
 ## 🧑‍🤝‍🧑 팀원 구성
 
 | <img src="https://avatars.githubusercontent.com/u/61217259?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/102642679?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/50689050?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/50124461?v=4" width="120" style="border-radius: 50%;" /> |
