@@ -6,7 +6,7 @@
 
 | <img src="https://avatars.githubusercontent.com/u/61217259?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/102642679?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/50689050?v=4" width="120" style="border-radius: 50%;" /> | <img src="https://avatars.githubusercontent.com/u/50124461?v=4" width="120" style="border-radius: 50%;" /> |
 | :--------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------: |
-| **J060\_김윤영** | **J167\_윤수연** | **J288\_허우솔** | **J289\_현승준** |
+| **[J060\_김윤영](https://github.com/KimYunYeong)** | **[J167\_윤수연](https://github.com/seha01130)** | **[J288\_허우솔](https://github.com/dnthf652)** | **[J289\_현승준](https://github.com/seungjoonH)** |
 
 <br />
 
