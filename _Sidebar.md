@@ -1,6 +1,8 @@
 
 # [🏠Home](Home) 
 
+## [📂 Notion](https://rapid-bubble-113.notion.site/TEAM-2Ryuk-2c3207f2334180df9885fc1c9faaffd6?source=copy_link)
+
 ## 🙌 팀 소개
 
 - [그라운드 룰](그라운드-룰)
