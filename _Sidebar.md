@@ -1,17 +1,21 @@
 
 # [🏠Home](Home) 
 
-<span>
+<div>
 <a target="_blank" href="https://rapid-bubble-113.notion.site/TEAM-2Ryuk-2c3207f2334180df9885fc1c9faaffd6">
   <img style="display: inline-block;" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=ffffff">
-</a>&nbsp;
+</a>
+</div>
+<div>
 <a target="_blank" href="https://www.figma.com/design/tqQlwooFxarpauITyIb1F2/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=0-1&t=ieqopGSEZg7urKrQ-1">
   <img style="display: inline-block;" src="https://img.shields.io/badge/Figma-f24e1e?style=for-the-badge&logo=figma&logoColor=ffffff">
-</a>&nbsp;
+</a>
+</div>
+<div>
 <a target="_blank" href="https://www.figma.com/board/pKgKfXgY2hQbMGjdSXudeB/%ED%85%8C%EC%98%A4%EC%9D%98-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%85%9C%ED%94%8C%EB%A6%BF--web26-?node-id=0-1&t=zfkjclSSRSpPYmuh-1">
   <img style="display: inline-block;" src="https://img.shields.io/badge/FigJam-8743f7?style=for-the-badge&logo=figma&logoColor=ffffff">
 </a>
-</span>
+</div>
 
 ## 🙌 팀 소개
 
