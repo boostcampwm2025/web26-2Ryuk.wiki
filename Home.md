@@ -15,7 +15,8 @@
 
 ## 🗓️ 주간 계획표
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d4369950-bc5a-4cf7-82fd-1239b71bea61" />
+<img width="500" alt="timetable" src="https://github.com/user-attachments/assets/f92576a9-312d-44e9-b148-7682a3af53d2" />
+
 
 <br />
 <br />
