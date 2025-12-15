@@ -15,8 +15,22 @@
 
 ## 🗓️ 주간 계획표
 
-<img width="500" alt="timetable" src="https://github.com/user-attachments/assets/f92576a9-312d-44e9-b148-7682a3af53d2" />
+<img width="558" height="628" alt="image" src="https://github.com/user-attachments/assets/280a71f8-2863-4991-b943-9a432bcbeacd" />
 
+<br />
+<br />
+<br />
+
+<details>
+<summary>지난 시간표</summary>
+
+<ul>
+<br />
+<li>1주차</li>
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/feefe503-3316-482f-be63-bdc04a0bdab0" />
+</ul>
+
+</details>
 
 <br />
 <br />
