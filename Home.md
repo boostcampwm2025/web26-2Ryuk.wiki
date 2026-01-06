@@ -45,3 +45,7 @@
 # 🎨 팀 캔버스
 
 [팀 캔버스](팀-캔버스)
+
+# 구현
+
+[엔티티 코드 수정 시 알아야 할 것](https://github.com/boostcampwm2025/web26-2Ryuk/wiki/db-%EC%9E%91%EC%97%85%ED%95%A0-%EB%95%8C-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-%EA%B2%83)
