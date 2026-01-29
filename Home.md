@@ -13,6 +13,14 @@
 
 <br />
 
+## 도메인 별 기능 상세
+[로그인](로그인)
+[방]
+[채팅]
+[음성채팅]
+[게임]
+
+
 ## 🔗 주요 문서 정리
 
 <a target="_blank" href="https://rapid-bubble-113.notion.site/TEAM-2Ryuk-2c3207f2334180df9885fc1c9faaffd6">
