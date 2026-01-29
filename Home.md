@@ -19,7 +19,6 @@
 
 <br />
 <br />
-<br />
 
 <details>
 <summary>지난 시간표</summary>
@@ -33,6 +32,13 @@
 </details>
 
 <br />
+
+# 🔗 주요 문서 정리
+
+<a target="_blank" href="https://rapid-bubble-113.notion.site/2cb207f23341805e8179c5afa39de444?source=copy_link">
+  <img style="display: inline-block;" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=ffffff">
+</a>
+
 <br />
 <br />
 
