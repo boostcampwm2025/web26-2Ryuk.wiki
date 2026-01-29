@@ -13,6 +13,15 @@
 
 <br />
 
+## 🔗 주요 문서 정리
+
+<a target="_blank" href="https://rapid-bubble-113.notion.site/2cb207f23341805e8179c5afa39de444?source=copy_link">
+  <img style="display: inline-block;" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=ffffff">
+</a>
+
+<br />
+<br />
+
 ## 🗓️ 주간 계획표
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/43501eae-7b44-4edb-92fa-ebc8a8c7314d" />
@@ -32,26 +41,3 @@
 </details>
 
 <br />
-
-# 🔗 주요 문서 정리
-
-<a target="_blank" href="https://rapid-bubble-113.notion.site/2cb207f23341805e8179c5afa39de444?source=copy_link">
-  <img style="display: inline-block;" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=ffffff">
-</a>
-
-<br />
-<br />
-
-# 📘 그라운드 룰
-
-[그라운드 룰](그라운드-룰)
-
-<br />
-
-# 🎨 팀 캔버스
-
-[팀 캔버스](팀-캔버스)
-
-# 구현
-
-[엔티티 코드 수정 시 알아야 할 것](https://github.com/boostcampwm2025/web26-2Ryuk/wiki/db-%EC%9E%91%EC%97%85%ED%95%A0-%EB%95%8C-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-%EA%B2%83)
