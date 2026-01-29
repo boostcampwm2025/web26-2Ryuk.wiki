@@ -35,6 +35,7 @@
 ## 🛠️ 설계
 
 - [백로그](https://github.com/orgs/boostcampwm2025/projects/255)
+- [폴더 구조](폴더-구조)
 - [API 명세](https://rapid-bubble-113.notion.site/API-2e0207f2334180a6b745f9ffdabb3391?source=copy_link)
 - [DB Schema](https://rapid-bubble-113.notion.site/DB-2df207f23341807da4eef6ac7e1cc19f?source=copy_link)
 
@@ -47,7 +48,3 @@
 
 - [컴포넌트 설계 철학](컴포넌트-설계-철학)
 - [컴포넌트 구조](컴포넌트-구조)
-
-## 🏗️ BE
-
-- [폴더 구조](폴더-구조)
