@@ -32,6 +32,17 @@
 
 - [기술스택](기술스택)
 
+## 설계
+
+- [백로그](https://github.com/orgs/boostcampwm2025/projects/255)
+- [API 명세](https://rapid-bubble-113.notion.site/API-2e0207f2334180a6b745f9ffdabb3391?source=copy_link)
+- [DB Schema](https://rapid-bubble-113.notion.site/DB-2df207f23341807da4eef6ac7e1cc19f?source=copy_link)
+
+## 💫 트러블슈팅
+
+- [이슈 해결 과정](https://rapid-bubble-113.notion.site/2cb207f2334180e8b3a5c889b8449a3a?v=2cb207f2334180fabf59000c34c5fb47&source=copy_link)
+- [논의 및 결정 사항](https://rapid-bubble-113.notion.site/2e8207f2334180babadee83d5391e7e2?v=2e8207f2334180d19aa2000cd4f2bb4f&source=copy_link)
+
 ## 🖥️ FE
 
 - [컴포넌트 설계 철학](컴포넌트-설계-철학)
