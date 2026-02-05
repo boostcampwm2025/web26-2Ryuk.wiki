@@ -16,7 +16,7 @@
 | **`RoomController`**          | `room.controller.ts`           | HTTP 요청을 처리하는 API 엔드포인트 제공. (방 생성, 조회, 삭제 등)       |
 | **`RoomService`**             | `room.service.ts`              | 핵심 비즈니스 로직 담당. (방 생명주기, 사용자 입장/퇴장, 호스트 이전 등) |
 | **`RoomGateway`**             | `room.gateway.ts`              | 웹소켓 연결 및 실시간 이벤트 수신. (`room:join`, `room:leave`)           |
-| **`RoomNotificationService`** | `room-notification.service.ts` | 특정 방의 모든 클라이언트에게 웹소켓 이벤트를 방송(Broadcast).           |
+| **`RoomNotificationService`** | `room-notification.service.ts` | 특정 방의 모든 클라이언트에게 웹소켓 이벤트를 브로드캐스트.              |
 | **`RoomRepository`**          | `room.repository.ts`           | 데이터 영속성 관리. Redis와의 모든 상호작용을 추상화.                    |
 
 ### 2.2. 데이터 모델 (Redis)
@@ -26,6 +26,7 @@ TypeORM 같은 ORM 엔티티 대신, Redis를 주 데이터 저장소로 사용�
 - **Room (`Hash`)**: `room:{roomId}` 키에 방의 메타데이터(제목, 호스트 ID, 인원수 등)를 저장.
 - **Room Members (`Set`)**: `room:{roomId}:members` 키에 해당 방에 참여한 모든 `userId`를 저장.
 - **Member Details (`Hash`)**: `room:{roomId}:members:{userId}` 키에 방 내에서 사용되는 사용자 상태 정보를 저장.
+- **Room Blacklist (`Set`)**: `room:{roomId}:blacklist` 키에 해당 방에서 추방된 `userId` 목록을 저장합니다.
 
 ### 2.3. REST API 엔드포인트 (`RoomController`)
 
@@ -52,23 +53,34 @@ TypeORM 같은 ORM 엔티티 대신, Redis를 주 데이터 저장소로 사용�
 
 #### Server → Client
 
-| Event                     | 설명                                      |
-| ------------------------- | ----------------------------------------- |
-| `room:participant_join`   | 새로운 사용자가 방에 입장했음을 알립니다. |
-| `room:participant_leave`  | 사용자가 방에서 나갔음을 알립니다.        |
-| `room:participant_delete` | 호스트에 의해 방이 삭제되었음을 알립니다. |
+| Event                     | 설명                                            |
+| ------------------------- | ----------------------------------------------- |
+| `room:participant_join`   | 새로운 사용자가 방에 입장했음을 알립니다.       |
+| `room:participant_leave`  | 사용자가 방에서 나갔음을 알립니다.              |
+| `room:participant_delete` | 호스트에 의해 방이 삭제되었음을 알립니다.       |
+| `room:room_updated`       | 방 정보(제목, 설정 등)가 변경되었음을 알립니다. |
+| `room:ban`                | 사용자가 방에서 추방되었음을 알립니다.          |
 
 ---
 
 ## 3. 프론트엔드 (FE)
 
-### 3.1. 상태 관리 아키텍처
+### 3.1. 주요 컴포넌트 및 서비스
 
-- **`roomStore` (Zustand)**: 현재 입장한 방의 모든 정보(ID, 제목, 참여자 목록 등)를 담는 **중앙 저장소(Single Source of Truth)** 입니다. `localStorage`에 방의 `id`만 저장하여 페이지 새로고침 시 재연결을 지원합니다.
-- **`RoomProvider` (React Component)**: 데이터를 직접 제공하지 않고, `roomStore`의 상태에 따라 다른 서비스(채팅, 음성)의 생명주기를 관리하는 **오케스트레이터(Orchestrator)** 입니다. `roomStore`의 `id` 유무에 따라 `RoomChatService`(채팅), `VoiceSessionManager`(음성) 같은 서비스를 시작하거나 중지시킵니다.
-- **`RoomChatService` (Service)**: 웹소켓 이벤트를 수신하고, 서버로부터 받은 데이터로 `roomStore`의 상태를 업데이트하여 UI와 상태를 동기화합니다.
+| 종류         | 이름              | 역할                                                                                                                                                                                      |
+| ------------ | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **스토어**   | `roomStore`       | 현재 입장한 방의 모든 정보(ID, 제목, 참여자 목록 등)를 담는 **중앙 저장소(Single Source of Truth)** 입니다. `localStorage`에 방의 `id`만 저장하여 페이지 새로고침 시 재연결을 지원합니다. |
+| **Provider** | `RoomProvider`    | 앱 로드 시 `roomStore`의 상태를 기반으로 이전 방 연결을 복원하는 **세션 복원 오케스트레이터** 역할을 합니다.                                                                              |
+| **서비스**   | `RoomChatService` | 특정 방의 웹소켓 연결 및 이벤트(채팅, 방 관련)를 관리하는 **WebSocket 이벤트 매니저**입니다. `useRoom` 훅에 콜백 기반 API를 제공하여 상태 업데이트를 중개합니다.                          |
+| **훅**       | `useRoom`         | `RoomChatService`에서 발생하는 이벤트를 구독하고, 수신된 데이터로 `roomStore`의 상태를 업데이트하여 UI와 상태를 동기화하는 **중개자 훅**입니다.                                           |
 
-### 3.2. 주요 기능별 플로우
+### 3.2. 상태 관리 아키텍처
+
+- **`roomStore` (Zustand)**: UI 렌더링과 직접적으로 관련된 **반응형 메타데이터**(예: `isMicOn`, `isSpeaking`)를 관리합니다.
+- **`VoiceStreamRegistry`**: `Zustand`에 저장할 수 없는 실시간 `MediaStream` 객체를 **비-반응형(Non-Reactive)으로 보관**하는 역할을 합니다.
+- **`VoiceSessionManager`**: 두 상태 관리 객체와 시그널링 서비스 사이에서 데이터 흐름을 조율하는 **오케스트레이터** 역할을 수행하여 각 부분의 책임을 명확히 분리합니다.
+
+### 3.3. 주요 기능별 플로우
 
 #### 방 목록 조회 및 입장
 
@@ -82,7 +94,7 @@ TypeORM 같은 ORM 엔티티 대신, Redis를 주 데이터 저장소로 사용�
 #### 실시간 동기화
 
 1.  한 사용자가 방에 입장했다고 가정합니다.
-2.  서버는 해당 방의 모든 클라이언트에게 `room:participant:join` 이벤트를 방송합니다.
+2.  서버는 해당 방의 모든 클라이언트에게 `room:participant:join` 이벤트를 브로드캐스트합니다.
 3.  각 클라이언트의 `RoomChatService`가 이 이벤트를 수신합니다.
 4.  `RoomChatService`는 수신한 참여자 데이터를 사용하여 `roomStore`의 `addParticipant` 액션을 호출합니다.
 5.  `roomStore`의 `participants` 상태 배열이 업데이트됩니다.
