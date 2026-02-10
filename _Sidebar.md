@@ -1,17 +1,42 @@
-# [🏠Home](Home)
+<a href="/home">
+<img width="1200" alt="hero" src="https://github.com/user-attachments/assets/f63c172c-e81f-4c98-8f89-64f1e4684926" />
+</a>
 
-## 📖 프로젝트 개요
+<br clear="both" />
+<br clear="both" />
+
+<!-- Overview -->
+<img width="1176" alt="overview" src="https://github.com/user-attachments/assets/980f511c-716a-40f0-97e3-2651b01c6fb2" />
+
+<br clear="both" />
+<br clear="both" />
 
 - [[기획서]]
 - [[기술스택]]
 
-## 🧑‍🤝‍🧑 팀 & 협업
+
+<br clear="both" />
+<br clear="both" />
+
+<!-- Team & Collaboration -->
+<img width="1176" alt="team-collaboration" src="https://github.com/user-attachments/assets/18ff7a05-ea45-4b36-a2b2-673a6ff811d7" />
+
+<br clear="both" />
+<br clear="both" />
 
 - [[그라운드 룰|그라운드-룰]]
 - [[팀 캔버스|팀-캔버스]]
 - [[팀 컨벤션|팀-컨벤션]]
 
-## 🎨 설계 & 구현
+
+<br clear="both" />
+<br clear="both" />
+
+<!-- Team & Collaboration -->
+<img width="1176" alt="team-collaboration" src="https://github.com/user-attachments/assets/c83f5952-3abb-4c58-a3df-8fc94a876351" />
+
+<br clear="both" />
+<br clear="both" />
 
 - [[디자인 시스템|디자인-시스템]]
 - [[폴더 구조|폴더-구조]]
@@ -19,19 +44,45 @@
 - [[컴포넌트 구조|컴포넌트-구조]]
 - [[도메인별 기술 문서 인덱스|도메인별-기술-문서-인덱스]]
 
-## ⚙️ 백엔드 & 데이터베이스
+
+<br clear="both" />
+<br clear="both" />
+
+<!-- Backend & Database -->
+<img width="1176" alt="backend-database" src="https://github.com/user-attachments/assets/ef6a58d5-ce9c-438c-bcd4-f28df70f2e1b" />
+
+<br clear="both" />
+<br clear="both" />
 
 - [API 명세](https://rapid-bubble-113.notion.site/API-2e0207f2334180a6b745f9ffdabb3391?source=copy_link)
 - [DB Schema](https://rapid-bubble-113.notion.site/DB-2df207f23341807da4eef6ac7e1cc19f?source=copy_link)
 - [[데이터베이스 마이그레이션 가이드|데이터베이스-마이그레이션-가이드]]
 
-## 🚀 진행 및 관리
+
+<br clear="both" />
+<br clear="both" />
+
+<!-- Progress & Management -->
+<img width="1176" alt="progress-management" src="https://github.com/user-attachments/assets/83ffae67-484d-4157-8731-c35c8c469e6d" />
+
+<br clear="both" />
+<br clear="both" />
+
 
 - [백로그](https://github.com/orgs/boostcampwm2025/projects/255)
 - [이슈 해결 과정](https://rapid-bubble-113.notion.site/2cb207f2334180e8b3a5c889b8449a3a?v=2cb207f2334180fabf59000c34c5fb47&source=copy_link)
 - [논의 및 결정 사항](https://rapid-bubble-113.notion.site/2e8207f2334180babadee83d5391e7e2?v=2e8207f2334180d19aa2000cd4f2bb4f&source=copy_link)
 
-## 🔗 외부 링크
+
+<br clear="both" />
+<br clear="both" />
+
+
+<!-- External Resources -->
+<img width="1176" alt="external-resources" src="https://github.com/user-attachments/assets/7d4b2d42-e4f8-4682-bb44-c11801a79935" />
+
+<br clear="both" />
+<br clear="both" />
 
 <div>
 <a target="_blank" href="https://rapid-bubble-113.notion.site/TEAM-2Ryuk-2c3207f2334180df9885fc1c9faaffd6">
