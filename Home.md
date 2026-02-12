@@ -44,6 +44,7 @@
 <h4>프로젝트 개요</h4>
 
 <div><a href="기획서"><img width="20px" height="20px" src="https://github.com/user-attachments/assets/d30f355d-db47-43f9-ad40-6b0b30bf2483" alt="github-icon" />&nbsp;기획서</a></div>
+<div><a href="브랜드-디자인"><img width="20px" height="20px" src="https://github.com/user-attachments/assets/d30f355d-db47-43f9-ad40-6b0b30bf2483" alt="github-icon" />&nbsp;브랜드 디자인</a></div>
 <div><a href="기술스택"><img width="20px" height="20px" src="https://github.com/user-attachments/assets/d30f355d-db47-43f9-ad40-6b0b30bf2483" alt="github-icon" />&nbsp;기술스택</a></div>
 <div><a href="아키텍쳐"><img width="20px" height="20px" src="https://github.com/user-attachments/assets/d30f355d-db47-43f9-ad40-6b0b30bf2483" alt="github-icon" />&nbsp;아키텍쳐</a></div>
 
