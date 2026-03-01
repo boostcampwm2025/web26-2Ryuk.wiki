@@ -33,7 +33,7 @@
 <br clear="both" />
 <br clear="both" />
 
-<!-- Team & Collaboration -->
+<!-- Design & Frontend -->
 <img width="1176" alt="team-collaboration" src="https://github.com/user-attachments/assets/c83f5952-3abb-4c58-a3df-8fc94a876351" />
 
 <br clear="both" />
@@ -43,6 +43,7 @@
 - [[폴더 구조|폴더-구조]]
 - [[컴포넌트 설계 철학|컴포넌트-설계-철학]]
 - [[컴포넌트 구조|컴포넌트-구조]]
+- [[비커채우기 게임 최적화|비커채우기-게임-최적화]]
 - [[도메인별 기술 문서 인덱스|도메인별-기술-문서-인덱스]]
 
 
